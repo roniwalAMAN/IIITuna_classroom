@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@600;700;800&display=swap');
+
+@theme {
+  --color-primary: #1e3a8a;
+  --color-secondary: #b45309;
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+  --color-text-main: #1f2937;
+  --color-text-muted: #6b7280;
+}
+
+@layer base {
+  body {
+    font-family: 'Inter', sans-serif;
+    @apply bg-background text-text-main selection:bg-secondary/25;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    font-family: 'Poppins', 'Inter', sans-serif;
+  }
+}
+
+@layer components {
+  .iiit-container {
+    @apply w-full max-w-[1440px] mx-auto;
+  }
+
+  .iiit-section {
+    @apply w-full py-16 px-6 md:px-12 lg:px-20;
+  }
+
+  .iiit-card {
+    @apply bg-white rounded-xl shadow-md border border-slate-200 transition-all duration-300 hover:shadow-lg;
+  }
+
+  .iiit-heading {
+    @apply text-2xl md:text-3xl font-bold text-primary;
+  }
+
+  .iiit-subtitle {
+    @apply text-sm uppercase tracking-wide text-slate-500 font-semibold;
+  }
+
+  .iiit-input {
+    @apply w-full bg-white border border-slate-300 rounded-xl px-4 py-3 text-text-main outline-none focus:border-primary;
+  }
+}
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  @apply bg-slate-100;
+}
+::-webkit-scrollbar-thumb {
+  @apply bg-slate-400 rounded-full;
+}
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-secondary;
+}
